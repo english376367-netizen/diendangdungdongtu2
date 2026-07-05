@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Tập: Chia Thì Động Từ (Present Simple)</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f0f4f8;
+            color: #333;
+            max-width: 850px;
+            margin: 30px auto;
+            padding: 20px;
+        }
+        .container {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .header-title {
+            background-color: #0056b3;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 30px;
+            display: inline-block;
+            font-size: 1.2em;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+        .image-ref {
+            font-style: italic;
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 0.95em;
+        }
+        .exercise-list {
+            margin-bottom: 30px;
+        }
+        .exercise-item {
+            font-size: 1.1em;
+            margin: 18px 0;
+            line-height: 1.8;
+            display: block;
+        }
+        input[type="text"] {
+            padding: 6px 10px;
+            font-size: 1em;
+            border: none;
+            border-bottom: 2px solid #999;
+            width: 160px;
+            text-align: center;
+            background-color: #fafafa;
+            transition: all 0.3s;
+        }
+        input[type="text"]:focus {
+            outline: none;
+            border-bottom-color: #0056b3;
+            background-color: #fff;
+        }
+        .verb-hint {
+            color: #555;
+            font-weight: 500;
+        }
+        button {
+            background-color: #28a745;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 1.1em;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.2s;
+            display: block;
+            width: 100%;
+        }
+        button:hover {
+            background-color: #218838;
+        }
+        .result-box {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            border-left: 6px solid #0056b3;
+            display: none;
+        }
+        .score {
+            font-size: 1.4em;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .explanation-title {
+            font-size: 1.2em;
+            color: #0056b3;
+            margin-top: 15px;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 5px;
+        }
+        .explanation-item {
+            margin: 12px 0;
+            font-size: 1em;
+            line-height: 1.5;
+        }
+        .correct-mark {
+            color: #28a745;
+            font-weight: bold;
+            margin-left: 8px;
+        }
+        .incorrect-mark {
+            color: #dc3545;
+            font-weight: bold;
+            margin-left: 8px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-title">7. Give the correct form of the verbs.</div>
+    <div class="image-ref">Nguồn bài tập tham chiếu từ hình ảnh: <strong>image_47319e.png</strong></div>
+
+    <!-- Danh sách câu hỏi nhập liệu -->
+    <div class="exercise-list">
+        <div class="exercise-item">
+            1. Janet <input type="text" id="q1" autocomplete="off"> a film on TV. <span class="verb-hint">( watch )</span>
+            <span id="res1"></span>
+        </div>
+        <div class="exercise-item">
+            2. The girl <input type="text" id="q2" autocomplete="off"> her homework. <span class="verb-hint">( finish )</span>
+            <span id="res2"></span>
+        </div>
+        <div class="exercise-item">
+            3. My father <input type="text" id="q3" autocomplete="off"> the TV. <span class="verb-hint">( fix )</span>
+            <span id="res3"></span>
+        </div>
+        <div class="exercise-item">
+            4. The children <input type="text" id="q4" autocomplete="off"> the museum every school year. <span class="verb-hint">( visit )</span>
+            <span id="res4"></span>
+        </div>
+        <div class="exercise-item">
+            5. Helen <input type="text" id="q5" autocomplete="off"> her hair every two days. <span class="verb-hint">( wash )</span>
+            <span id="res5"></span>
+        </div>
+        <div class="exercise-item">
+            6. My friend <input type="text" id="q6" autocomplete="off"> to cheer my up. <span class="verb-hint">( try )</span>
+            <span id="res6"></span>
+        </div>
+        <div class="exercise-item">
+            7. They <input type="text" id="q7" autocomplete="off"> me a CD every Christmas. <span class="verb-hint">( give )</span>
+            <span id="res7"></span>
+        </div>
+        <div class="exercise-item">
+            8. My mother always <input type="text" id="q8" autocomplete="off"> the cake into six. <span class="verb-hint">( divide )</span>
+            <span id="res8"></span>
+        </div>
+        <div class="exercise-item">
+            9. I <input type="text" id="q9" autocomplete="off"> for you whatever happens. <span class="verb-hint">( wait )</span>
+            <span id="res9"></span>
+        </div>
+        <div class="exercise-item">
+            10. Mr. Harry usually <input type="text" id="q10" autocomplete="off"> the heavy boxes to his house. <span class="verb-hint">( carry )</span>
+            <span id="res10"></span>
+        </div>
+        <div class="exercise-item">
+            11. My family <input type="text" id="q11" autocomplete="off"> a trip to the UK every year. <span class="verb-hint">( plan )</span>
+            <span id="res11"></span>
+        </div>
+        <div class="exercise-item">
+            12. Karen and Sara <input type="text" id="q12" autocomplete="off"> the guitar. <span class="verb-hint">( play )</span>
+            <span id="res12"></span>
+        </div>
+    </div>
+
+    <button onclick="gradeExercise()">Nộp Bài & Xem Đáp Án</button>
+
+    <!-- Khung hiển thị kết quả chấm điểm và giải thích -->
+    <div id="resultBox" class="result-box">
+        <div id="scoreText" class="score"></div>
+        
+        <div class="explanation-title">Đáp án & Giải thích chi tiết từng câu:</div>
+        
+        <div class="explanation-item"><strong>Câu 1: watches</strong> - "Janet" là ngôi thứ 3 số ít, động từ kết thúc bằng đuôi "-ch" nên thêm "-es".</div>
+        <div class="explanation-item"><strong>Câu 2: finishes</strong> - "The girl" là ngôi thứ 3 số ít, động từ kết thúc bằng đuôi "-sh" nên thêm "-es".</div>
+        <div class="explanation-item"><strong>Câu 3: fixes</strong> - "My father" là ngôi thứ 3 số ít, động từ kết thúc bằng đuôi "-x" nên thêm "-es".</div>
+        <div class="explanation-item"><strong>Câu 4: visit</strong> - "The children" là danh từ số nhiều (những đứa trẻ) nên động từ giữ nguyên mẫu.</div>
+        <div class="explanation-item"><strong>Câu 5: washes</strong> - "Helen" là ngôi thứ 3 số ít, động từ kết thúc bằng đuôi "-sh" nên thêm "-es".</div>
+        <div class="explanation-item"><strong>Câu 6: tries</strong> - "My friend" là ngôi thứ 3 số ít, động từ kết thúc bằng phụ âm + "y", ta đổi "y" thành "i" rồi thêm "-es".</div>
+        <div class="explanation-item"><strong>Câu 7: give</strong> - Chủ ngữ là "They" (số nhiều) nên động từ giữ nguyên mẫu.</div>
+        <div class="explanation-item"><strong>Câu 8: divides</strong> - "My mother" là ngôi thứ 3 số ít, động từ có sẵn đuôi "-e" chỉ cần thêm "-s".</div>
+        <div class="explanation-item"><strong>Câu 9: wait</strong> - Chủ ngữ là "I" nên động từ giữ nguyên mẫu.</div>
+        <div class="explanation-item"><strong>Câu 10: carries</strong> - "Mr. Harry" là ngôi thứ 3 số ít, động từ tận cùng phụ âm + "y", đổi thành "i" rồi thêm "-es".</div>
+        <div class="explanation-item"><strong>Câu 11: plans</strong> - "My family" ở đây được tính là một danh từ tập hợp số ít chỉ một gia đình thống nhất, động từ thêm "-s".</div>
+        <div class="explanation-item"><strong>Câu 12: play</strong> - "Karen and Sara" là hai người (chủ ngữ số nhiều) nên động từ giữ nguyên mẫu.</div>
+    </div>
+</div>
+
+<script>
+    function gradeExercise() {
+        // Khai báo đáp án chính xác (chữ thường)
+        const answerKey = {
+            q1: "watches",
+            q2: "finishes",
+            q3: "fixes",
+            q4: "visit",
+            q5: "washes",
+            q6: "tries",
+            q7: "give",
+            q8: "divides",
+            q9: "wait",
+            q10: "carries",
+            q11: "plans",
+            q12: "play"
+        };
+
+        let correctCount = 0;
+        const total = 12;
+
+        for (let i = 1; i <= total; i++) {
+            const inputElement = document.getElementById("q" + i);
+            const resultSpan = document.getElementById("res" + i);
+            
+            // Lấy giá trị, xóa khoảng trắng thừa đầu đuôi và chuyển thành chữ thường để so khớp chính xác
+            const userAns = inputElement.value.trim().toLowerCase();
+            const correctAns = answerKey["q" + i];
+
+            if (userAns === correctAns) {
+                correctCount++;
+                resultSpan.innerHTML = "<span class='correct-mark'>✓ Đúng</span>";
+                inputElement.style.borderBottomColor = "#28a745";
+            } else {
+                resultSpan.innerHTML = `<span class='incorrect-mark'>✗ Sai (Đáp án: ${correctAns})</span>`;
+                inputElement.style.borderBottomColor = "#dc3545";
+            }
+        }
+
+        // Hiển thị hộp kết quả
+        const resultBox = document.getElementById("resultBox");
+        const scoreText = document.getElementById("scoreText");
+        
+        resultBox.style.display = "block";
+        scoreText.innerHTML = `Bạn đạt được: <span style="color: ${correctCount === total ? '#28a745' : '#dc3545'}">${correctCount}/${total}</span> câu đúng!`;
+
+        // Tự động cuộn mượt xuống hộp giải thích kết quả
+        resultBox.scrollIntoView({ behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
